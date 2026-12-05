@@ -1,0 +1,33 @@
+/* The Vireo Reach — page chrome only; the game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #04060f;
+  color: #e8eefc;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  padding: 16px;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 1px solid #26304d;
+  border-radius: 8px;
+  background: #050914;
+}
+
+.hint {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: #9fb0cf;
+}
